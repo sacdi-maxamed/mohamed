@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Jamhuriya University Registration</title>
+  <style>
+    body {
+  font-family: Arial;
+  background: #f4f4f4;
+}
+
+h1, h2 {
+  text-align: center;
+}
+
+form {
+  background: white;
+  width: 350px;
+  margin: auto;
+  padding: 20px;
+  border-radius: 5px;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+input, select, button {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+}
+
+button {
+  background: green;
+  color: white;
+  border: none;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+#message {
+  text-align: center;
+  margin-top: 10px;
+}
+
+  </style>
+</head>
+<body>
+
+  <h1>Jamhuriya University</h1>
+  <h2>Student Registration Form</h2>
+
+  <form id="registrationForm">
+    <label>Full Name:</label>
+    <input type="text" id="name">
+
+    <label>Email:</label>
+    <input type="text" id="email">
+
+    <label>Phone Number:</label>
+    <input type="text" id="phone">
+
+    <label>Faculty:</label>
+    <select id="faculty">
+      <option value="">Select Faculty</option>
+      <option>Computer Science</option>
+      <option>Business</option>
+      <option>Medicine</option>
+      
+    </select>
+
+    <label>Password:</label>
+    <input type="password" id="password">
+
+    <button type="submit">Register</button>
+  </form>
+
+  <p id="message"></p>
+
+  <script src="mohamed.js"></script>
+</body>
+</html>
